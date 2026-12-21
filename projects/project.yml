@@ -1,0 +1,29 @@
+apiVersion: argoproj.io/v1alpha1
+kind: AppProject
+metadata:
+  name: frontend-team
+  namespace: argocd
+
+spec:
+  description: this project holds frontend-app
+  sourceRepos:
+    - https://github.com/viraj0510/argocd-demos.git
+  destinations:
+    - namespace: frontend
+      server: https://172.31.20.13:33893
+
+  clusterResourceWhitelist:
+    - group: "*"
+      kind: "*"
+
+  namespaceResourceWhitelist:
+    - group: "*"
+      kind: "*"
+    
+  roles:
+    - name: fronted-admins
+      description: Admins for frontend team
+      policies:
+        - p, proj:frontend-team:frontend-admins, applications, *, frontend-team/*, allow
+
+
