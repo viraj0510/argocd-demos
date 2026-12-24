@@ -1,0 +1,28 @@
+controller:
+  metrics:
+    enabled: true
+
+server:
+  metrics:
+    enabled: true
+
+repoServer:
+  metrics:
+    enabled: true
+
+applicationSet:
+  metrics:
+    enabled: true
+
+notifications:
+  argocdUrl: "http://34.211.64.192:8080"
+  metrics:
+    enabled: true
+
+dex:
+  metrics:
+    enabled: true
+
+redis:
+  metrics:
+    enabled: true
