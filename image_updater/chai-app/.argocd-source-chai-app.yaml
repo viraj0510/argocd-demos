@@ -1,4 +1,4 @@
 kustomize:
   images:
   - trainwithshubham/chai-devops:v1.0.3
-  - viraj0510/chai-devops:v1.0.4
+  - viraj0510/chai-devops:v1.0.5
